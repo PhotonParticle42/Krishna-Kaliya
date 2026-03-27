@@ -1,0 +1,10 @@
+# Build output
+build/
+
+# Compiled binaries
+*.o
+*.out
+*.exe
+
+# VS Code local config
+.vscode/
